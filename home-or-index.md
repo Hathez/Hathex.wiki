@@ -1,4 +1,4 @@
-[[c언어 주요 문법 정리 by GPT]]
+[[c언어 문법 예제]]
 <br>
 [c언어 주요 문법 정리합니다. 제발 확인해주세요~](https://github.com/Hathez/Hathex/wiki/c%EC%96%B8%EC%96%B4-%EB%AC%B8%EB%B2%95-%EC%98%88%EC%A0%9C)
 <br>
